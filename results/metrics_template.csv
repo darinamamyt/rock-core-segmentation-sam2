@@ -1,0 +1,3 @@
+model,dataset,metric,value,notes
+SAM2,synthetic,IoU,,fill in if available
+SAM2,real,IoU,,private data excluded

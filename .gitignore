@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Private data / generated outputs
+data/private/
+data/synthetic/
+*.pkl
+*.pt
+*.pth
+checkpoints/
+
+# Blender / renders
+*.blend1
+render_output/
+
+# OS
+.DS_Store
+Thumbs.db
